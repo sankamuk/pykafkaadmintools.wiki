@@ -2,18 +2,14 @@
 
 Below are the property name, usage, type of value.
 
-- config.     : **app.hostname**
-
-  description : 
-
-  value.      :
+*   config.     : **app.hostname**
+*   description : 
+*   value.      :
 
 
-- config.     : **app.port**
-
-  description : 
-
-  value.      :
+*   config.     : **app.port**
+*   description : 
+*   value.      :
 
 
 - config.     : **app.debug**

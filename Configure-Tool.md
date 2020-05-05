@@ -3,70 +3,70 @@
 Below are the property name, usage, type of value.
 
 *   config.     : **app.hostname**
-*   description : 
-*   value.      :
+*   description : Hostname to expose HTTP endpoint
+*   value.      : 0.0.0.0, 192.168.56.107, test.server.com, etc
 
 <br>
 <br>
 
 *   config.     : **app.port**
-*   description : 
-*   value.      :
+*   description : Port for the tools HTTP endpoint
+*   value.      : 80, 443, 8080
 
 <br>
 <br>
 
 *   config.     : **app.debug**
-*   description : 
-*   value.      :
+*   description : Enable debug logging
+*   value.      : True, False
 
 <br>
 <br>
 
 *   config.     : **app.ssl_enabled**
-*   description : 
-*   value.      :
+*   description : Enable SSL
+*   value.      : yes, no
 
 <br>
 <br>
 
 *   config.     : **app.ssl_cert**
-*   description : 
-*   value.      :
+*   description : SSL Certificate file
+*   value.      : /data/kafka/conf/server.cert
 
 <br>
 <br>
 
 *   config.     : **app.ssl_key**
-*   description : 
-*   value.      :
+*   description : SSL Key file
+*   value.      : /data/kafka/conf/server.key
 
 <br>
 <br>
 
 *   config.     : **app.valid_users**
-*   description : 
-*   value.      :
+*   description : List of value user and password separeated by ,
+*   value.      : user1:password1,user2:password2
 
 <br>
 <br>
 
 *   config.     : **cluster.broker.listeners**
-*   description : 
-*   value.      :
+*   description : Kafka Cluster broker
+*   value.      : server2:9092,server2:9092,server3:9092
 
 <br>
 <br>
 
 *   config.     : **cluster.security.protocol**
-*   description : 
-*   value.      :
+*   description : Security Protocol
+*   value.      : SSL, PLAINTEXT
 
 <br>
 <br>
 
 *   config.     : **cluster.ssl.cafile**
-*   description : 
+*   description : Kafka Cluster SSL CA file
 *   value.      :
 
 <br>

@@ -67,68 +67,68 @@ Below are the property name, usage, type of value.
 
 *   config.     : **cluster.ssl.cafile**
 *   description : Kafka Cluster SSL CA file
-*   value.      :
+*   value.      : /data/kafka/conf/ca
 
 <br>
 <br>
 
 *   config.     : **cluster.ssl.keyfile**
-*   description : 
-*   value.      :
+*   description : Kafka Client SSL Key File
+*   value.      : /data/kafka/conf/server.key
 
 <br>
 <br>
 
 *   config.     : **cluster.ssl.certfile**
-*   description : 
-*   value.      :
+*   description : Kafka Client SSL Certifiate File
+*   value.      : /data/kafka/conf/server.cert
 
 <br>
 <br>
 
 *   config.     : **ssh.user**
-*   description : 
+*   description : Kafka cluster broker host ssh login user
 *   value.      :
 
 <br>
 <br>
 
 *   config.     : **ssh.password**
-*   description : 
+*   description : Kafka cluster broker host ssh login password
 *   value.      :
 
 <br>
 <br>
 
 *   config.     : **ssh.issudo**
-*   description : 
-*   value.      :
+*   description : Kafka cluster broker service script need sudo priviledge 
+*   value.      : yes, no
 
 <br>
 <br>
 
 *   config.     : **ssh.kafka.service_script**
-*   description : 
-*   value.      :
+*   description : Kafka cluster broker service script
+*   value.      : service kafka
 
 <br>
 <br>
 
 *   config.     : **ssh.kafka.get_expected_string**
-*   description : 
-*   value.      :
+*   description : Kafka cluster broker service script status check expected output
+*   value.      : started
 
 <br>
 <br>
 
 *   config.     : **ssh.kafka.start_expected_string**
-*   description : 
-*   value.      :
+*   description : Kafka cluster broker service script startup expected output
+*   value.      : started
 
 <br>
 <br>
 
 *   config.     : **ssh.kafka.stop_expected_string**
-*   description : 
-*   value.      :
+*   description : Kafka cluster broker service script shutdown expected output
+*   value.      : stopped
 

@@ -12,118 +12,84 @@ Below are the property name, usage, type of value.
 *   value.      :
 
 
-- config.     : **app.debug**
-
-  description : 
-
-  value.      :
+*   config.     : **app.debug**
+*   description : 
+*   value.      :
 
 
-- config.     : **app.ssl_enabled**
-
-  description : 
-
-  value.      :
+*   config.     : **app.ssl_enabled**
+*   description : 
+*   value.      :
 
 
-- config.     : **app.ssl_cert**
+*   config.     : **app.ssl_cert**
+*   description : 
+*   value.      :
 
-  description : 
-
-  value.      :
-
-- config.     : **app.ssl_key**
-
-  description : 
-
-  value.      :
+*   config.     : **app.ssl_key**
+*   description : 
+*   value.      :
 
 
-- config.     : **app.valid_users**
-
-  description : 
-
-  value.      :
+*   config.     : **app.valid_users**
+*   description : 
+*   value.      :
 
 
-- config.     : **cluster.broker.listeners**
-
-  description : 
-
-  value.      :
+*   config.     : **cluster.broker.listeners**
+*   description : 
+*   value.      :
 
 
-- config.     : **cluster.security.protocol**
-
-  description : 
-
-  value.      :
+*   config.     : **cluster.security.protocol**
+*   description : 
+*   value.      :
 
 
-- config.     : **cluster.ssl.cafile**
+*   config.     : **cluster.ssl.cafile**
+*   description : 
+*   value.      :
 
-  description : 
+*   config.     : **cluster.ssl.keyfile**
+*   description : 
+*   value.      :
 
-  value.      :
-
-- config.     : **cluster.ssl.keyfile**
-
-  description : 
-
-  value.      :
-
-- config.     : **cluster.ssl.certfile**
-
-  description : 
-
-  value.      :
+*   config.     : **cluster.ssl.certfile**
+*   description : 
+*   value.      :
 
 
-- config.     : **ssh.user**
-
-  description : 
-
-  value.      :
+*   config.     : **ssh.user**
+*   description : 
+*   value.      :
 
 
-- config.     : **ssh.password**
-
-  description : 
-
-  value.      :
+*   config.     : **ssh.password**
+*   description : 
+*   value.      :
 
 
-- config.     : **ssh.issudo**
-
-  description : 
-
-  value.      :
+*   config.     : **ssh.issudo**
+*   description : 
+*   value.      :
 
 
-- config.     : **ssh.kafka.service_script**
-
-  description : 
-
-  value.      :
+*   config.     : **ssh.kafka.service_script**
+*   description : 
+*   value.      :
 
 
-- config.     : **ssh.kafka.get_expected_string**
-
-  description : 
-
-  value.      :
+*   config.     : **ssh.kafka.get_expected_string**
+*   description : 
+*   value.      :
 
 
-- config.     : **ssh.kafka.start_expected_string**
-
-  description : 
-
-  value.      :
+*   config.     : **ssh.kafka.start_expected_string**
+*   description : 
+*   value.      :
 
 
-- config.     : **ssh.kafka.stop_expected_string**
-
-  description : 
-
-  value.      :
+*   config.     : **ssh.kafka.stop_expected_string**
+*   description : 
+*   value.      :
 

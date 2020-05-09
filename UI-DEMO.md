@@ -1,0 +1,17 @@
+The swagger UI for the tool has a home page as below at the root of the service URL.
+
+[Home]()
+
+Before doing any operation authorize yourself with any user in the app.user property.
+
+[Home]()
+
+To manage Topics use the Topic endpoints shown below.
+
+[Home]()
+`Note` the Topic model definition to understand the data to be posted.
+
+To manage Topics use the Topic endpoints shown below.
+
+[Home]()
+`Note` the Topic model definition to understand the data to be posted.

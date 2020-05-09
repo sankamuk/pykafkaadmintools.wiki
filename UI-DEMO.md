@@ -10,10 +10,15 @@
 ![Authorize](https://github.com/sankamuk/pykafkaadmintools/blob/master/images/authorize.png)
 
 
+***
+
 - To manage Topics use the Topic endpoints shown below.
 
 ![Topic](https://github.com/sankamuk/pykafkaadmintools/blob/master/images/topic.png)
 `Note` the Topic model definition to understand the data to be posted.
+
+
+***
 
 
 - To manage _**Topics configurations**_ use the Config endpoints shown below.
@@ -22,10 +27,16 @@
 `Note` the Config model definition to understand the data to be posted.
 
 
+***
+
+
 - To manage _**Topics ACLs**_, use the ACL endpoints shown below.
 
 ![ACL](https://github.com/sankamuk/pykafkaadmintools/blob/master/images/acl.png)
 `Note` the ACL model definition to understand the data to be posted.
+
+
+***
 
 
 - To manage _**Kafka broker services(host processes)**_ use the Service endpoints shown below.
@@ -34,8 +45,13 @@
 `Note` the Service model definition to understand the data to be posted.
 
 
+***
+
+
 - To manage _**Kafka Broker configuration**_ use the BrokerCFG endpoints shown below.
 
 ![BrokerCFG](https://github.com/sankamuk/pykafkaadmintools/blob/master/images/brokerconfig.png)
 `Note` the BrokerCFG model definition to understand the data to be posted.
 
+
+***

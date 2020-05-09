@@ -1,6 +1,6 @@
 The swagger UI for the tool has a home page as below at the root of the service URL.
 
-![home](https://github.com/sankamuk/pykafkaadmintools/images/home.png)
+![home](https://github.com/sankamuk/pykafkaadmintools/blob/master/images/home.png)
 
 Before doing any operation authorize yourself with any user in the app.user property.
 

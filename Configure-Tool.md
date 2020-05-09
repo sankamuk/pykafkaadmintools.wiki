@@ -86,6 +86,13 @@ Below are the property name, usage, type of value.
 <br>
 <br>
 
+*   config.     : **cluster.kafka.config**
+*   description : Kafka Broker configuration file
+*   value.      : /data/kafka/conf/server.properties
+
+<br>
+<br>
+
 *   config.     : **ssh.user**
 *   description : Kafka cluster broker host ssh login user
 *   value.      :
